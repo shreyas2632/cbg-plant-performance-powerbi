@@ -117,4 +117,4 @@ No Windows? `report/CBG Plant Performance Report.pdf` shows the report pages.
 
 I'm **Shreyas Patil**, a mechanical engineer doing an MSc in Business Analytics at Dublin City University. Before the MSc I ran operations and reporting across six biogas/RNG plants. This project is my attempt at the report I always wanted back then.
 
-If you work in plant operations or reliability, I'd like to hear how your site counts the cost of downtime. Open an issue or reach me on LinkedIn.
+If you work in plant operations or reliability, I'd like to hear how your site counts the cost of downtime. Open an issue or reach me on [LinkedIn](https://www.linkedin.com/in/shreyas-patil-694097225/).
