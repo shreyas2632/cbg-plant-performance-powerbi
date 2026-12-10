@@ -19,14 +19,14 @@ This Power BI report puts both numbers side by side for a compressed biogas (CBG
 | CBG produced vs target | **6,124 t** vs 6,570 t (**93.2%**) |
 | Plant availability | **86.7%** |
 | Unplanned downtime | **1,049 hours**, about 44 days |
-| Breakdown repair spend (PM02) | **₹2.91M** |
+| Breakdown repair spend (PM02) | **₹2.93M** |
 | Production margin lost to breakdowns | **₹1.55M** |
 | True cost of breakdowns | **≈ ₹4.5M**, about 53% more than the repair bill |
 | Preventive spend (PM01) | **₹0.26M**, about 8% of maintenance spend |
 
 ## What the data says
 
-**1. A third of the repair bill is missing from the ledger.**
+**1. A third of the true cost never reaches the ledger.**
 For every ₹1 spent fixing a breakdown, another ₹0.53 was lost in production. That loss never appears in the maintenance budget, because it shows up as lower output, not as a cost line.
 
 **2. Breakdowns are expensive. Preventive work isn't.**
