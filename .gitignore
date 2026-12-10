@@ -1,3 +1,13 @@
+# OS clutter
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Office / Power BI lock and temp files
 ~$*
 *.tmp
+*.bak
+
+# Power BI project (PBIP) local-only files
+.pbi/localSettings.json
+.pbi/cache.abf
