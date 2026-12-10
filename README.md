@@ -10,6 +10,8 @@ This Power BI report puts both numbers side by side for a compressed biogas (CBG
 
 > **About the data:** everything in this repo is synthetic. The plant, equipment, SAP notification numbers and costs were generated to behave like a real CBG plant. They are not exported from any company. Use them for learning and portfolio work only.
 
+![Maintenance Financial Intelligence page: assets ranked by total failure cost](images/04-financial-intelligence.png)
+
 ---
 
 ## The short version
@@ -46,6 +48,12 @@ Five assets account for 34% of all breakdown cost. The second most expensive is 
 | **Equipment Reliability** | Which assets fail most often, and what fails on them? |
 | **Maintenance and Cost** | Where does the maintenance money go: labour, spares or contractors? Preventive or corrective? |
 | **Maintenance Financial Intelligence** | What does each asset's failure *really* cost? What should we do first: P1 act now, P2 plan, or P3 monitor? |
+
+| Executive Performance | Equipment Reliability |
+|---|---|
+| ![Executive Performance page](images/01-executive-performance.png) | ![Equipment Reliability page](images/02-equipment-reliability.png) |
+| **Maintenance and Cost** | **Maintenance Financial Intelligence** |
+| ![Maintenance and Cost page](images/03-maintenance-and-cost.png) | ![Maintenance Financial Intelligence page](images/04-financial-intelligence.png) |
 
 ## How it's built
 
@@ -90,7 +98,8 @@ No Windows? `report/CBG Plant Performance Report.pdf` shows the report pages.
 
 ```
 ├── report/        .pbix file and PDF export
-└── data/          the three synthetic source workbooks
+├── data/          the three synthetic source workbooks
+└── images/        page images used above
 ```
 
 ## Limitations
