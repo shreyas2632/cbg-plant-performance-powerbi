@@ -32,7 +32,7 @@ This Power BI report puts both numbers side by side for a compressed biogas (CBG
 For every ₹1 spent fixing a breakdown, another ₹0.53 was lost in production. That loss never appears in the maintenance budget, because it shows up as lower output, not as a cost line.
 
 **2. Breakdowns are expensive. Preventive work isn't.**
-A low-lubrication failure cost ₹164.7K in lost margin over the year. All the preventive lubrication jobs together cost ₹1.2K. The same gap appears for every failure mode: each one costs between ₹84K and ₹208K in lost margin, while each type of preventive task costs about ₹1K for the whole year.
+Low-lubrication breakdowns cost ₹272.9K to repair and another ₹164.7K in lost margin over the year, ₹437.6K in total. All the preventive lubrication jobs together cost ₹44.2K to carry out and lost only ₹1.2K of production while they ran. The same gap appears for every failure mode: each breakdown type loses between ₹84K and ₹208K in margin, while each type of preventive task loses about ₹1K.
 
 **3. The top failure modes all give warning signs first.**
 Misalignment (₹208K lost), overheating (₹180K) and blockage (₹167K) lead the list, followed closely by low lubrication, seal leakage and sensor faults. Vibration and temperature usually drift before these failures, and the SCADA data already records both.
