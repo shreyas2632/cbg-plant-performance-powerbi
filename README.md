@@ -47,10 +47,6 @@ Five assets account for 34% of all breakdown cost. The second most expensive is 
 | **Maintenance and Cost** | Where does the maintenance money go: labour, spares or contractors? Preventive or corrective? |
 | **Maintenance Financial Intelligence** | What does each asset's failure *really* cost? What should we do first: P1 act now, P2 plan, or P3 monitor? |
 
-| Executive Performance | Equipment Reliability | Maintenance and Cost |
-|---|---|---|
-| ![](screenshots/01-executive-performance.png) | ![](screenshots/02-equipment-reliability.png) | ![](screenshots/03-maintenance-and-cost.png) |
-
 ## How it's built
 
 ```mermaid
@@ -94,8 +90,7 @@ No Windows? `report/CBG Plant Performance Report.pdf` shows the report pages.
 
 ```
 ├── report/        .pbix file and PDF export
-├── data/          the three synthetic source workbooks
-└── screenshots/   page images used above
+└── data/          the three synthetic source workbooks
 ```
 
 ## Limitations
